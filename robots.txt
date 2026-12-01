@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://priyankadevi2003.github.io/priyanka-portfolio/sitemap.xml
