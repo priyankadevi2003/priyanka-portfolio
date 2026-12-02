@@ -18,6 +18,7 @@ navbar.insertBefore(menuButton, navLinks);
 menuButton.addEventListener("click", () => {
 
     navLinks.classList.toggle("active");
+    navbar.classList.toggle("menu-open");
 
     menuButton.innerHTML = navLinks.classList.contains("active")
         ? "✕"
