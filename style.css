@@ -2313,3 +2313,70 @@ a {
 
 }
 
+
+/* =====================================
+   MOBILE NAVIGATION FIX
+===================================== */
+
+.menu-toggle {
+    display: none;
+}
+
+@media (max-width: 768px) {
+
+    .navbar {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        gap: 15px;
+    }
+
+    .menu-toggle {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: 42px;
+        height: 42px;
+        border: 1px solid #dce6d9;
+        border-radius: 8px;
+        background: #edf3eb;
+        color: #103f29;
+        font-size: 25px;
+        cursor: pointer;
+    }
+
+    .nav-links {
+        display: none;
+        width: 100%;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 15px;
+        padding: 20px;
+        background: #ffffff;
+        border: 1px solid #e5eae3;
+        border-radius: 10px;
+    }
+
+    .nav-links.active {
+        display: flex;
+    }
+
+    .nav-links a {
+        display: block;
+        font-size: 15px;
+        padding: 5px 0;
+    }
+
+    .nav-button {
+        display: none;
+    }
+
+    .navbar.menu-open .nav-button {
+        display: block;
+        width: 100%;
+        text-align: center;
+    }
+}
+
+
+
